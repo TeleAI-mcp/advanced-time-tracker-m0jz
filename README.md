@@ -1,2 +1,3 @@
-# advanced-time-tracker-m0jz
+# Advanced Time Tracker M0Jz
+
 A time tracking and billing tool for modern development workflows.
